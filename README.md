@@ -78,7 +78,7 @@ Research-AI-Agent/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-username/Research-AI-Agent.git
+git clone https://github.com/noelregis718/Research-AI-Agent.git
 cd Research-AI-Agent
 pip install -r requirements.txt
 ```
